@@ -3,11 +3,8 @@ from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.model_selection import train_test_split,GridSearchCV, cross_val_score, KFold
 from sklearn.linear_model import LinearRegression
-<<<<<<< HEAD
 from sklearn.tree import DecisionTreeRegressor
 from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor
-=======
->>>>>>> 0983c9cbefc3b890522692539c57555ba5ac3d5e
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 import seaborn as sns
 import pandas as pd
@@ -20,11 +17,7 @@ df = df.drop(columns=['Financial flows to developing countries (US $)','Land Are
 df = df.dropna()
 
 # Separate features and target before type selection
-<<<<<<< HEAD
 y = df['Renewable-electricity-generating-capacity-per-capita'] # variable to predict
-=======
-y = df['Renewable-electricity-generating-capacity-per-capita']
->>>>>>> 0983c9cbefc3b890522692539c57555ba5ac3d5e
 X = df.drop(columns=['Renewable-electricity-generating-capacity-per-capita'])
 
 # Identify numeric and categorical columns
